@@ -1,0 +1,1 @@
+-- Analysis queries 1-18 go here

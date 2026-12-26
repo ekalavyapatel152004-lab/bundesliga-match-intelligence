@@ -1,0 +1,613 @@
+file,match_id,date,league,season,matchday,home_team,away_team,finished,result_name,result_type_id,result_type_kind,home_goals,away_goals,result_description
+bl2_2010.json,10391,2010-08-20T18:00:00,bl2,2010,1. Spieltag,Hertha BSC,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10391,2010-08-20T18:00:00,bl2,2010,1. Spieltag,Hertha BSC,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10397,2010-08-20T18:00:00,bl2,2010,1. Spieltag,Alemannia Aachen,1. FC Union Berlin,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10397,2010-08-20T18:00:00,bl2,2010,1. Spieltag,Alemannia Aachen,1. FC Union Berlin,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10398,2010-08-20T18:00:00,bl2,2010,1. Spieltag,FSV Frankfurt,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10398,2010-08-20T18:00:00,bl2,2010,1. Spieltag,FSV Frankfurt,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10392,2010-08-21T13:00:00,bl2,2010,1. Spieltag,SC Paderborn 07,Erzgebirge Aue,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10392,2010-08-21T13:00:00,bl2,2010,1. Spieltag,SC Paderborn 07,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10396,2010-08-21T13:00:00,bl2,2010,1. Spieltag,FC Ingolstadt 04,FC Augsburg,True,Endergebnis,0,Unknown,1,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10396,2010-08-21T13:00:00,bl2,2010,1. Spieltag,FC Ingolstadt 04,FC Augsburg,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10393,2010-08-22T13:30:00,bl2,2010,1. Spieltag,Energie Cottbus,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10393,2010-08-22T13:30:00,bl2,2010,1. Spieltag,Energie Cottbus,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10395,2010-08-22T13:30:00,bl2,2010,1. Spieltag,SpVgg Greuther Fürth,Karlsruher SC,True,Endergebnis,0,Unknown,4,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10395,2010-08-22T13:30:00,bl2,2010,1. Spieltag,SpVgg Greuther Fürth,Karlsruher SC,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10399,2010-08-22T13:30:00,bl2,2010,1. Spieltag,VfL Osnabrück,MSV Duisburg,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10399,2010-08-22T13:30:00,bl2,2010,1. Spieltag,VfL Osnabrück,MSV Duisburg,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10394,2010-08-23T20:15:00,bl2,2010,1. Spieltag,VfL Bochum,TSV 1860 München,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10394,2010-08-23T20:15:00,bl2,2010,1. Spieltag,VfL Bochum,TSV 1860 München,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10403,2010-08-27T18:00:00,bl2,2010,2. Spieltag,FC Augsburg,SC Paderborn 07,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10403,2010-08-27T18:00:00,bl2,2010,2. Spieltag,FC Augsburg,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10405,2010-08-27T18:00:00,bl2,2010,2. Spieltag,Erzgebirge Aue,VfL Bochum,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10405,2010-08-27T18:00:00,bl2,2010,2. Spieltag,Erzgebirge Aue,VfL Bochum,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10408,2010-08-27T18:00:00,bl2,2010,2. Spieltag,Rot-Weiss Oberhausen,FSV Frankfurt,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10408,2010-08-27T18:00:00,bl2,2010,2. Spieltag,Rot-Weiss Oberhausen,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10401,2010-08-28T13:00:00,bl2,2010,2. Spieltag,MSV Duisburg,FC Ingolstadt 04,True,Endergebnis,0,Unknown,4,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10401,2010-08-28T13:00:00,bl2,2010,2. Spieltag,MSV Duisburg,FC Ingolstadt 04,True,Halbzeit,0,Unknown,3,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10407,2010-08-28T13:00:00,bl2,2010,2. Spieltag,1. FC Union Berlin,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10407,2010-08-28T13:00:00,bl2,2010,2. Spieltag,1. FC Union Berlin,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10402,2010-08-29T13:30:00,bl2,2010,2. Spieltag,DSC Arminia Bielefeld,Energie Cottbus,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10402,2010-08-29T13:30:00,bl2,2010,2. Spieltag,DSC Arminia Bielefeld,Energie Cottbus,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10404,2010-08-29T13:30:00,bl2,2010,2. Spieltag,TSV 1860 München,VfL Osnabrück,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10404,2010-08-29T13:30:00,bl2,2010,2. Spieltag,TSV 1860 München,VfL Osnabrück,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10406,2010-08-29T13:30:00,bl2,2010,2. Spieltag,Karlsruher SC,Alemannia Aachen,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10406,2010-08-29T13:30:00,bl2,2010,2. Spieltag,Karlsruher SC,Alemannia Aachen,True,Halbzeit,0,Unknown,3,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10400,2010-08-30T20:15:00,bl2,2010,2. Spieltag,Fortuna Düsseldorf,Hertha BSC,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10400,2010-08-30T20:15:00,bl2,2010,2. Spieltag,Fortuna Düsseldorf,Hertha BSC,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10410,2010-09-10T18:00:00,bl2,2010,3. Spieltag,SC Paderborn 07,1. FC Union Berlin,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10410,2010-09-10T18:00:00,bl2,2010,3. Spieltag,SC Paderborn 07,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10414,2010-09-10T18:00:00,bl2,2010,3. Spieltag,FC Ingolstadt 04,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10414,2010-09-10T18:00:00,bl2,2010,3. Spieltag,FC Ingolstadt 04,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10417,2010-09-10T18:00:00,bl2,2010,3. Spieltag,VfL Osnabrück,Erzgebirge Aue,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10417,2010-09-10T18:00:00,bl2,2010,3. Spieltag,VfL Osnabrück,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10411,2010-09-11T13:00:00,bl2,2010,3. Spieltag,MSV Duisburg,TSV 1860 München,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10411,2010-09-11T13:00:00,bl2,2010,3. Spieltag,MSV Duisburg,TSV 1860 München,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10416,2010-09-11T13:00:00,bl2,2010,3. Spieltag,FSV Frankfurt,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10416,2010-09-11T13:00:00,bl2,2010,3. Spieltag,FSV Frankfurt,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10409,2010-09-12T13:30:00,bl2,2010,3. Spieltag,Hertha BSC,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10409,2010-09-12T13:30:00,bl2,2010,3. Spieltag,Hertha BSC,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10412,2010-09-12T13:30:00,bl2,2010,3. Spieltag,VfL Bochum,FC Augsburg,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10412,2010-09-12T13:30:00,bl2,2010,3. Spieltag,VfL Bochum,FC Augsburg,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10415,2010-09-12T13:30:00,bl2,2010,3. Spieltag,SpVgg Greuther Fürth,Alemannia Aachen,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10415,2010-09-12T13:30:00,bl2,2010,3. Spieltag,SpVgg Greuther Fürth,Alemannia Aachen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10413,2010-09-13T20:15:00,bl2,2010,3. Spieltag,Energie Cottbus,Karlsruher SC,True,Endergebnis,0,Unknown,5,5,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10413,2010-09-13T20:15:00,bl2,2010,3. Spieltag,Energie Cottbus,Karlsruher SC,True,Halbzeit,0,Unknown,2,4,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10422,2010-09-17T18:00:00,bl2,2010,4. Spieltag,SpVgg Greuther Fürth,FSV Frankfurt,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10422,2010-09-17T18:00:00,bl2,2010,4. Spieltag,SpVgg Greuther Fürth,FSV Frankfurt,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10424,2010-09-17T18:00:00,bl2,2010,4. Spieltag,1. FC Union Berlin,Hertha BSC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10424,2010-09-17T18:00:00,bl2,2010,4. Spieltag,1. FC Union Berlin,Hertha BSC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10425,2010-09-17T18:00:00,bl2,2010,4. Spieltag,Alemannia Aachen,Energie Cottbus,True,Endergebnis,0,Unknown,2,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10425,2010-09-17T18:00:00,bl2,2010,4. Spieltag,Alemannia Aachen,Energie Cottbus,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10420,2010-09-18T13:00:00,bl2,2010,4. Spieltag,Karlsruher SC,SC Paderborn 07,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10420,2010-09-18T13:00:00,bl2,2010,4. Spieltag,Karlsruher SC,SC Paderborn 07,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10426,2010-09-18T13:00:00,bl2,2010,4. Spieltag,Rot-Weiss Oberhausen,VfL Bochum,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10426,2010-09-18T13:00:00,bl2,2010,4. Spieltag,Rot-Weiss Oberhausen,VfL Bochum,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10418,2010-09-19T13:30:00,bl2,2010,4. Spieltag,Fortuna Düsseldorf,TSV 1860 München,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10418,2010-09-19T13:30:00,bl2,2010,4. Spieltag,Fortuna Düsseldorf,TSV 1860 München,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10419,2010-09-19T13:30:00,bl2,2010,4. Spieltag,DSC Arminia Bielefeld,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10419,2010-09-19T13:30:00,bl2,2010,4. Spieltag,DSC Arminia Bielefeld,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10421,2010-09-19T13:30:00,bl2,2010,4. Spieltag,FC Augsburg,VfL Osnabrück,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10421,2010-09-19T13:30:00,bl2,2010,4. Spieltag,FC Augsburg,VfL Osnabrück,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10423,2010-09-19T13:30:00,bl2,2010,4. Spieltag,Erzgebirge Aue,MSV Duisburg,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10423,2010-09-19T13:30:00,bl2,2010,4. Spieltag,Erzgebirge Aue,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10427,2010-09-21T17:30:00,bl2,2010,5. Spieltag,Hertha BSC,Karlsruher SC,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10427,2010-09-21T17:30:00,bl2,2010,5. Spieltag,Hertha BSC,Karlsruher SC,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10428,2010-09-21T17:30:00,bl2,2010,5. Spieltag,SC Paderborn 07,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10428,2010-09-21T17:30:00,bl2,2010,5. Spieltag,SC Paderborn 07,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10433,2010-09-21T17:30:00,bl2,2010,5. Spieltag,Energie Cottbus,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10433,2010-09-21T17:30:00,bl2,2010,5. Spieltag,Energie Cottbus,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10434,2010-09-21T17:30:00,bl2,2010,5. Spieltag,FSV Frankfurt,Alemannia Aachen,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10434,2010-09-21T17:30:00,bl2,2010,5. Spieltag,FSV Frankfurt,Alemannia Aachen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10429,2010-09-22T17:30:00,bl2,2010,5. Spieltag,MSV Duisburg,FC Augsburg,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10429,2010-09-22T17:30:00,bl2,2010,5. Spieltag,MSV Duisburg,FC Augsburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10430,2010-09-22T17:30:00,bl2,2010,5. Spieltag,VfL Bochum,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10430,2010-09-22T17:30:00,bl2,2010,5. Spieltag,VfL Bochum,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10431,2010-09-22T17:30:00,bl2,2010,5. Spieltag,TSV 1860 München,Erzgebirge Aue,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10431,2010-09-22T17:30:00,bl2,2010,5. Spieltag,TSV 1860 München,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10432,2010-09-22T17:30:00,bl2,2010,5. Spieltag,FC Ingolstadt 04,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10432,2010-09-22T17:30:00,bl2,2010,5. Spieltag,FC Ingolstadt 04,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10435,2010-09-22T17:30:00,bl2,2010,5. Spieltag,VfL Osnabrück,1. FC Union Berlin,True,Endergebnis,0,Unknown,4,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10435,2010-09-22T17:30:00,bl2,2010,5. Spieltag,VfL Osnabrück,1. FC Union Berlin,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10438,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Energie Cottbus,Hertha BSC,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10438,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Energie Cottbus,Hertha BSC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10440,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Karlsruher SC,FSV Frankfurt,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10440,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Karlsruher SC,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10444,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Alemannia Aachen,SC Paderborn 07,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10444,2010-09-24T18:00:00,bl2,2010,6. Spieltag,Alemannia Aachen,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10437,2010-09-25T13:00:00,bl2,2010,6. Spieltag,DSC Arminia Bielefeld,Erzgebirge Aue,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10437,2010-09-25T13:00:00,bl2,2010,6. Spieltag,DSC Arminia Bielefeld,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10442,2010-09-25T13:00:00,bl2,2010,6. Spieltag,SpVgg Greuther Fürth,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10442,2010-09-25T13:00:00,bl2,2010,6. Spieltag,SpVgg Greuther Fürth,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10439,2010-09-26T13:30:00,bl2,2010,6. Spieltag,FC Augsburg,TSV 1860 München,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10439,2010-09-26T13:30:00,bl2,2010,6. Spieltag,FC Augsburg,TSV 1860 München,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10441,2010-09-26T13:30:00,bl2,2010,6. Spieltag,Rot-Weiss Oberhausen,VfL Osnabrück,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10441,2010-09-26T13:30:00,bl2,2010,6. Spieltag,Rot-Weiss Oberhausen,VfL Osnabrück,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10443,2010-09-26T13:30:00,bl2,2010,6. Spieltag,1. FC Union Berlin,MSV Duisburg,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10443,2010-09-26T13:30:00,bl2,2010,6. Spieltag,1. FC Union Berlin,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10436,2010-09-27T20:15:00,bl2,2010,6. Spieltag,Fortuna Düsseldorf,VfL Bochum,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10436,2010-09-27T20:15:00,bl2,2010,6. Spieltag,Fortuna Düsseldorf,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10446,2010-10-01T18:00:00,bl2,2010,7. Spieltag,SC Paderborn 07,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10446,2010-10-01T18:00:00,bl2,2010,7. Spieltag,SC Paderborn 07,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10447,2010-10-01T18:00:00,bl2,2010,7. Spieltag,MSV Duisburg,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10447,2010-10-01T18:00:00,bl2,2010,7. Spieltag,MSV Duisburg,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10450,2010-10-01T18:00:00,bl2,2010,7. Spieltag,FC Ingolstadt 04,Karlsruher SC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10450,2010-10-01T18:00:00,bl2,2010,7. Spieltag,FC Ingolstadt 04,Karlsruher SC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10448,2010-10-02T13:00:00,bl2,2010,7. Spieltag,VfL Bochum,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10448,2010-10-02T13:00:00,bl2,2010,7. Spieltag,VfL Bochum,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10452,2010-10-02T13:00:00,bl2,2010,7. Spieltag,VfL Osnabrück,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,2,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10452,2010-10-02T13:00:00,bl2,2010,7. Spieltag,VfL Osnabrück,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,3,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10449,2010-10-03T13:30:00,bl2,2010,7. Spieltag,TSV 1860 München,1. FC Union Berlin,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10449,2010-10-03T13:30:00,bl2,2010,7. Spieltag,TSV 1860 München,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10451,2010-10-03T13:30:00,bl2,2010,7. Spieltag,FSV Frankfurt,Energie Cottbus,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10451,2010-10-03T13:30:00,bl2,2010,7. Spieltag,FSV Frankfurt,Energie Cottbus,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10453,2010-10-03T13:30:00,bl2,2010,7. Spieltag,Erzgebirge Aue,FC Augsburg,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10453,2010-10-03T13:30:00,bl2,2010,7. Spieltag,Erzgebirge Aue,FC Augsburg,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10445,2010-10-04T20:15:00,bl2,2010,7. Spieltag,Hertha BSC,Alemannia Aachen,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10445,2010-10-04T20:15:00,bl2,2010,7. Spieltag,Hertha BSC,Alemannia Aachen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10457,2010-10-15T18:00:00,bl2,2010,8. Spieltag,SpVgg Greuther Fürth,VfL Osnabrück,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10457,2010-10-15T18:00:00,bl2,2010,8. Spieltag,SpVgg Greuther Fürth,VfL Osnabrück,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10458,2010-10-15T18:00:00,bl2,2010,8. Spieltag,1. FC Union Berlin,Erzgebirge Aue,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10458,2010-10-15T18:00:00,bl2,2010,8. Spieltag,1. FC Union Berlin,Erzgebirge Aue,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10461,2010-10-15T18:00:00,bl2,2010,8. Spieltag,Fortuna Düsseldorf,FC Augsburg,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10461,2010-10-15T18:00:00,bl2,2010,8. Spieltag,Fortuna Düsseldorf,FC Augsburg,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10456,2010-10-16T13:00:00,bl2,2010,8. Spieltag,Karlsruher SC,VfL Bochum,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10456,2010-10-16T13:00:00,bl2,2010,8. Spieltag,Karlsruher SC,VfL Bochum,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10462,2010-10-16T13:00:00,bl2,2010,8. Spieltag,FSV Frankfurt,Hertha BSC,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10462,2010-10-16T13:00:00,bl2,2010,8. Spieltag,FSV Frankfurt,Hertha BSC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10455,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Energie Cottbus,SC Paderborn 07,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10455,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Energie Cottbus,SC Paderborn 07,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10459,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Alemannia Aachen,FC Ingolstadt 04,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10459,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Alemannia Aachen,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10460,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Rot-Weiss Oberhausen,TSV 1860 München,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10460,2010-10-17T13:30:00,bl2,2010,8. Spieltag,Rot-Weiss Oberhausen,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10454,2010-10-18T20:15:00,bl2,2010,8. Spieltag,DSC Arminia Bielefeld,MSV Duisburg,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10454,2010-10-18T20:15:00,bl2,2010,8. Spieltag,DSC Arminia Bielefeld,MSV Duisburg,True,Halbzeit,0,Unknown,0,3,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10463,2010-10-22T18:00:00,bl2,2010,9. Spieltag,Hertha BSC,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10463,2010-10-22T18:00:00,bl2,2010,9. Spieltag,Hertha BSC,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10464,2010-10-22T18:00:00,bl2,2010,9. Spieltag,FC Augsburg,1. FC Union Berlin,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10464,2010-10-22T18:00:00,bl2,2010,9. Spieltag,FC Augsburg,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10470,2010-10-22T18:00:00,bl2,2010,9. Spieltag,VfL Osnabrück,Energie Cottbus,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10470,2010-10-22T18:00:00,bl2,2010,9. Spieltag,VfL Osnabrück,Energie Cottbus,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10468,2010-10-23T13:00:00,bl2,2010,9. Spieltag,FC Ingolstadt 04,FSV Frankfurt,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10468,2010-10-23T13:00:00,bl2,2010,9. Spieltag,FC Ingolstadt 04,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10469,2010-10-23T13:00:00,bl2,2010,9. Spieltag,TSV 1860 München,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10469,2010-10-23T13:00:00,bl2,2010,9. Spieltag,TSV 1860 München,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10465,2010-10-24T13:30:00,bl2,2010,9. Spieltag,SC Paderborn 07,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10465,2010-10-24T13:30:00,bl2,2010,9. Spieltag,SC Paderborn 07,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10466,2010-10-24T13:30:00,bl2,2010,9. Spieltag,VfL Bochum,Alemannia Aachen,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10466,2010-10-24T13:30:00,bl2,2010,9. Spieltag,VfL Bochum,Alemannia Aachen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10467,2010-10-24T13:30:00,bl2,2010,9. Spieltag,MSV Duisburg,Karlsruher SC,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10467,2010-10-24T13:30:00,bl2,2010,9. Spieltag,MSV Duisburg,Karlsruher SC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10471,2010-10-25T20:15:00,bl2,2010,9. Spieltag,Erzgebirge Aue,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10471,2010-10-25T20:15:00,bl2,2010,9. Spieltag,Erzgebirge Aue,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10473,2010-10-29T18:00:00,bl2,2010,10. Spieltag,DSC Arminia Bielefeld,1. FC Union Berlin,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10473,2010-10-29T18:00:00,bl2,2010,10. Spieltag,DSC Arminia Bielefeld,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10477,2010-10-29T18:00:00,bl2,2010,10. Spieltag,FSV Frankfurt,SC Paderborn 07,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10477,2010-10-29T18:00:00,bl2,2010,10. Spieltag,FSV Frankfurt,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10478,2010-10-29T18:00:00,bl2,2010,10. Spieltag,SpVgg Greuther Fürth,Erzgebirge Aue,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10478,2010-10-29T18:00:00,bl2,2010,10. Spieltag,SpVgg Greuther Fürth,Erzgebirge Aue,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10475,2010-10-30T13:00:00,bl2,2010,10. Spieltag,Hertha BSC,FC Ingolstadt 04,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10475,2010-10-30T13:00:00,bl2,2010,10. Spieltag,Hertha BSC,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10476,2010-10-30T13:00:00,bl2,2010,10. Spieltag,Karlsruher SC,TSV 1860 München,True,Endergebnis,0,Unknown,2,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10476,2010-10-30T13:00:00,bl2,2010,10. Spieltag,Karlsruher SC,TSV 1860 München,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10474,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Energie Cottbus,VfL Bochum,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10474,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Energie Cottbus,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10479,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Alemannia Aachen,VfL Osnabrück,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10479,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Alemannia Aachen,VfL Osnabrück,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10480,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Rot-Weiss Oberhausen,FC Augsburg,True,Endergebnis,0,Unknown,0,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10480,2010-10-31T13:30:00,bl2,2010,10. Spieltag,Rot-Weiss Oberhausen,FC Augsburg,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10472,2010-11-01T20:15:00,bl2,2010,10. Spieltag,Fortuna Düsseldorf,MSV Duisburg,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10472,2010-11-01T20:15:00,bl2,2010,10. Spieltag,Fortuna Düsseldorf,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10484,2010-11-05T18:00:00,bl2,2010,11. Spieltag,VfL Bochum,FSV Frankfurt,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10484,2010-11-05T18:00:00,bl2,2010,11. Spieltag,VfL Bochum,FSV Frankfurt,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10486,2010-11-05T18:00:00,bl2,2010,11. Spieltag,FC Ingolstadt 04,Energie Cottbus,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10486,2010-11-05T18:00:00,bl2,2010,11. Spieltag,FC Ingolstadt 04,Energie Cottbus,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10489,2010-11-05T18:00:00,bl2,2010,11. Spieltag,Erzgebirge Aue,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10489,2010-11-05T18:00:00,bl2,2010,11. Spieltag,Erzgebirge Aue,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10481,2010-11-06T13:00:00,bl2,2010,11. Spieltag,FC Augsburg,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10481,2010-11-06T13:00:00,bl2,2010,11. Spieltag,FC Augsburg,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10483,2010-11-06T13:00:00,bl2,2010,11. Spieltag,MSV Duisburg,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10483,2010-11-06T13:00:00,bl2,2010,11. Spieltag,MSV Duisburg,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10482,2010-11-07T13:30:00,bl2,2010,11. Spieltag,SC Paderborn 07,Hertha BSC,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10482,2010-11-07T13:30:00,bl2,2010,11. Spieltag,SC Paderborn 07,Hertha BSC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10485,2010-11-07T13:30:00,bl2,2010,11. Spieltag,TSV 1860 München,Alemannia Aachen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10485,2010-11-07T13:30:00,bl2,2010,11. Spieltag,TSV 1860 München,Alemannia Aachen,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10487,2010-11-07T13:30:00,bl2,2010,11. Spieltag,1. FC Union Berlin,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10487,2010-11-07T13:30:00,bl2,2010,11. Spieltag,1. FC Union Berlin,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10488,2010-11-08T20:15:00,bl2,2010,11. Spieltag,VfL Osnabrück,Karlsruher SC,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10488,2010-11-08T20:15:00,bl2,2010,11. Spieltag,VfL Osnabrück,Karlsruher SC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10490,2010-11-12T18:00:00,bl2,2010,12. Spieltag,Fortuna Düsseldorf,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10490,2010-11-12T18:00:00,bl2,2010,12. Spieltag,Fortuna Düsseldorf,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10493,2010-11-12T18:00:00,bl2,2010,12. Spieltag,Karlsruher SC,Erzgebirge Aue,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10493,2010-11-12T18:00:00,bl2,2010,12. Spieltag,Karlsruher SC,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10494,2010-11-12T18:00:00,bl2,2010,12. Spieltag,SpVgg Greuther Fürth,FC Augsburg,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10494,2010-11-12T18:00:00,bl2,2010,12. Spieltag,SpVgg Greuther Fürth,FC Augsburg,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10491,2010-11-13T13:00:00,bl2,2010,12. Spieltag,DSC Arminia Bielefeld,VfL Osnabrück,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10491,2010-11-13T13:00:00,bl2,2010,12. Spieltag,DSC Arminia Bielefeld,VfL Osnabrück,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10496,2010-11-13T13:00:00,bl2,2010,12. Spieltag,FSV Frankfurt,1. FC Union Berlin,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10496,2010-11-13T13:00:00,bl2,2010,12. Spieltag,FSV Frankfurt,1. FC Union Berlin,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10492,2010-11-14T13:30:00,bl2,2010,12. Spieltag,Energie Cottbus,TSV 1860 München,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10492,2010-11-14T13:30:00,bl2,2010,12. Spieltag,Energie Cottbus,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10495,2010-11-14T13:30:00,bl2,2010,12. Spieltag,Alemannia Aachen,MSV Duisburg,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10495,2010-11-14T13:30:00,bl2,2010,12. Spieltag,Alemannia Aachen,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10498,2010-11-14T13:30:00,bl2,2010,12. Spieltag,FC Ingolstadt 04,SC Paderborn 07,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10498,2010-11-14T13:30:00,bl2,2010,12. Spieltag,FC Ingolstadt 04,SC Paderborn 07,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10497,2010-11-15T20:15:00,bl2,2010,12. Spieltag,Hertha BSC,VfL Bochum,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10497,2010-11-15T20:15:00,bl2,2010,12. Spieltag,Hertha BSC,VfL Bochum,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10505,2010-11-19T18:00:00,bl2,2010,13. Spieltag,1. FC Union Berlin,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10505,2010-11-19T18:00:00,bl2,2010,13. Spieltag,1. FC Union Berlin,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10506,2010-11-19T18:00:00,bl2,2010,13. Spieltag,Rot-Weiss Oberhausen,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10506,2010-11-19T18:00:00,bl2,2010,13. Spieltag,Rot-Weiss Oberhausen,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10507,2010-11-19T20:30:00,bl2,2010,13. Spieltag,VfL Osnabrück,Hertha BSC,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10507,2010-11-19T20:30:00,bl2,2010,13. Spieltag,VfL Osnabrück,Hertha BSC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10500,2010-11-20T13:00:00,bl2,2010,13. Spieltag,SC Paderborn 07,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10500,2010-11-20T13:00:00,bl2,2010,13. Spieltag,SC Paderborn 07,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10502,2010-11-20T13:00:00,bl2,2010,13. Spieltag,VfL Bochum,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10502,2010-11-20T13:00:00,bl2,2010,13. Spieltag,VfL Bochum,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10499,2010-11-21T13:30:00,bl2,2010,13. Spieltag,FC Augsburg,Karlsruher SC,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10499,2010-11-21T13:30:00,bl2,2010,13. Spieltag,FC Augsburg,Karlsruher SC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10503,2010-11-21T13:30:00,bl2,2010,13. Spieltag,TSV 1860 München,FSV Frankfurt,True,Endergebnis,0,Unknown,3,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10503,2010-11-21T13:30:00,bl2,2010,13. Spieltag,TSV 1860 München,FSV Frankfurt,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10504,2010-11-21T13:30:00,bl2,2010,13. Spieltag,Erzgebirge Aue,Alemannia Aachen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10504,2010-11-21T13:30:00,bl2,2010,13. Spieltag,Erzgebirge Aue,Alemannia Aachen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10501,2010-11-22T20:15:00,bl2,2010,13. Spieltag,MSV Duisburg,Energie Cottbus,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10501,2010-11-22T20:15:00,bl2,2010,13. Spieltag,MSV Duisburg,Energie Cottbus,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10508,2010-11-26T18:00:00,bl2,2010,14. Spieltag,VfL Bochum,SC Paderborn 07,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10508,2010-11-26T18:00:00,bl2,2010,14. Spieltag,VfL Bochum,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10510,2010-11-26T18:00:00,bl2,2010,14. Spieltag,DSC Arminia Bielefeld,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10510,2010-11-26T18:00:00,bl2,2010,14. Spieltag,DSC Arminia Bielefeld,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10513,2010-11-26T18:00:00,bl2,2010,14. Spieltag,FSV Frankfurt,VfL Osnabrück,True,Endergebnis,0,Unknown,4,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10513,2010-11-26T18:00:00,bl2,2010,14. Spieltag,FSV Frankfurt,VfL Osnabrück,True,Halbzeit,0,Unknown,4,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10509,2010-11-27T13:00:00,bl2,2010,14. Spieltag,Hertha BSC,MSV Duisburg,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10509,2010-11-27T13:00:00,bl2,2010,14. Spieltag,Hertha BSC,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10512,2010-11-27T13:00:00,bl2,2010,14. Spieltag,Alemannia Aachen,FC Augsburg,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10512,2010-11-27T13:00:00,bl2,2010,14. Spieltag,Alemannia Aachen,FC Augsburg,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10511,2010-11-28T13:30:00,bl2,2010,14. Spieltag,Karlsruher SC,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10511,2010-11-28T13:30:00,bl2,2010,14. Spieltag,Karlsruher SC,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10514,2010-11-28T13:30:00,bl2,2010,14. Spieltag,FC Ingolstadt 04,1. FC Union Berlin,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10514,2010-11-28T13:30:00,bl2,2010,14. Spieltag,FC Ingolstadt 04,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10515,2010-11-28T13:30:00,bl2,2010,14. Spieltag,Energie Cottbus,Erzgebirge Aue,True,Endergebnis,0,Unknown,6,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10515,2010-11-28T13:30:00,bl2,2010,14. Spieltag,Energie Cottbus,Erzgebirge Aue,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10516,2010-11-29T20:15:00,bl2,2010,14. Spieltag,SpVgg Greuther Fürth,TSV 1860 München,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10516,2010-11-29T20:15:00,bl2,2010,14. Spieltag,SpVgg Greuther Fürth,TSV 1860 München,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10519,2010-12-03T18:00:00,bl2,2010,15. Spieltag,MSV Duisburg,FSV Frankfurt,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10519,2010-12-03T18:00:00,bl2,2010,15. Spieltag,MSV Duisburg,FSV Frankfurt,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10521,2010-12-03T18:00:00,bl2,2010,15. Spieltag,Rot-Weiss Oberhausen,Alemannia Aachen,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10521,2010-12-03T18:00:00,bl2,2010,15. Spieltag,Rot-Weiss Oberhausen,Alemannia Aachen,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10522,2010-12-03T18:00:00,bl2,2010,15. Spieltag,VfL Osnabrück,SC Paderborn 07,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10522,2010-12-03T18:00:00,bl2,2010,15. Spieltag,VfL Osnabrück,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10517,2010-12-04T13:00:00,bl2,2010,15. Spieltag,FC Augsburg,Energie Cottbus,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10517,2010-12-04T13:00:00,bl2,2010,15. Spieltag,FC Augsburg,Energie Cottbus,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10524,2010-12-04T13:00:00,bl2,2010,15. Spieltag,DSC Arminia Bielefeld,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,1,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10524,2010-12-04T13:00:00,bl2,2010,15. Spieltag,DSC Arminia Bielefeld,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10518,2010-12-05T13:30:00,bl2,2010,15. Spieltag,Fortuna Düsseldorf,Karlsruher SC,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10518,2010-12-05T13:30:00,bl2,2010,15. Spieltag,Fortuna Düsseldorf,Karlsruher SC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10520,2010-12-05T13:30:00,bl2,2010,15. Spieltag,TSV 1860 München,Hertha BSC,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10520,2010-12-05T13:30:00,bl2,2010,15. Spieltag,TSV 1860 München,Hertha BSC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10523,2010-12-05T13:30:00,bl2,2010,15. Spieltag,Erzgebirge Aue,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10523,2010-12-05T13:30:00,bl2,2010,15. Spieltag,Erzgebirge Aue,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10525,2010-12-06T20:15:00,bl2,2010,15. Spieltag,1. FC Union Berlin,VfL Bochum,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10525,2010-12-06T20:15:00,bl2,2010,15. Spieltag,1. FC Union Berlin,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10530,2010-12-10T18:00:00,bl2,2010,16. Spieltag,Karlsruher SC,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10530,2010-12-10T18:00:00,bl2,2010,16. Spieltag,Karlsruher SC,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10532,2010-12-10T18:00:00,bl2,2010,16. Spieltag,SpVgg Greuther Fürth,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10532,2010-12-10T18:00:00,bl2,2010,16. Spieltag,SpVgg Greuther Fürth,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10533,2010-12-10T18:00:00,bl2,2010,16. Spieltag,Alemannia Aachen,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10533,2010-12-10T18:00:00,bl2,2010,16. Spieltag,Alemannia Aachen,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10527,2010-12-11T13:00:00,bl2,2010,16. Spieltag,SC Paderborn 07,MSV Duisburg,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10527,2010-12-11T13:00:00,bl2,2010,16. Spieltag,SC Paderborn 07,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10534,2010-12-11T13:00:00,bl2,2010,16. Spieltag,FSV Frankfurt,FC Augsburg,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10534,2010-12-11T13:00:00,bl2,2010,16. Spieltag,FSV Frankfurt,FC Augsburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10526,2010-12-12T13:30:00,bl2,2010,16. Spieltag,Hertha BSC,Erzgebirge Aue,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10526,2010-12-12T13:30:00,bl2,2010,16. Spieltag,Hertha BSC,Erzgebirge Aue,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10529,2010-12-12T13:30:00,bl2,2010,16. Spieltag,VfL Bochum,VfL Osnabrück,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10529,2010-12-12T13:30:00,bl2,2010,16. Spieltag,VfL Bochum,VfL Osnabrück,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10531,2010-12-12T13:30:00,bl2,2010,16. Spieltag,FC Ingolstadt 04,TSV 1860 München,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10531,2010-12-12T13:30:00,bl2,2010,16. Spieltag,FC Ingolstadt 04,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10528,2010-12-13T20:15:00,bl2,2010,16. Spieltag,Energie Cottbus,1. FC Union Berlin,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10528,2010-12-13T20:15:00,bl2,2010,16. Spieltag,Energie Cottbus,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10536,2010-12-17T18:00:00,bl2,2010,17. Spieltag,MSV Duisburg,VfL Bochum,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10536,2010-12-17T18:00:00,bl2,2010,17. Spieltag,MSV Duisburg,VfL Bochum,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10537,2010-12-17T18:00:00,bl2,2010,17. Spieltag,DSC Arminia Bielefeld,Alemannia Aachen,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10537,2010-12-17T18:00:00,bl2,2010,17. Spieltag,DSC Arminia Bielefeld,Alemannia Aachen,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10535,2010-12-18T13:00:00,bl2,2010,17. Spieltag,Fortuna Düsseldorf,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10535,2010-12-18T13:00:00,bl2,2010,17. Spieltag,Fortuna Düsseldorf,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10542,2010-12-18T13:00:00,bl2,2010,17. Spieltag,FC Augsburg,Hertha BSC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10542,2010-12-18T13:00:00,bl2,2010,17. Spieltag,FC Augsburg,Hertha BSC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10538,2010-12-19T13:30:00,bl2,2010,17. Spieltag,TSV 1860 München,SC Paderborn 07,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10538,2010-12-19T13:30:00,bl2,2010,17. Spieltag,TSV 1860 München,SC Paderborn 07,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10540,2010-12-19T13:30:00,bl2,2010,17. Spieltag,Rot-Weiss Oberhausen,Energie Cottbus,True,Endergebnis,0,Unknown,0,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10540,2010-12-19T13:30:00,bl2,2010,17. Spieltag,Rot-Weiss Oberhausen,Energie Cottbus,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10541,2010-12-19T13:30:00,bl2,2010,17. Spieltag,VfL Osnabrück,FC Ingolstadt 04,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10541,2010-12-19T13:30:00,bl2,2010,17. Spieltag,VfL Osnabrück,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10539,2010-12-20T20:15:00,bl2,2010,17. Spieltag,1. FC Union Berlin,Karlsruher SC,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10539,2010-12-20T20:15:00,bl2,2010,17. Spieltag,1. FC Union Berlin,Karlsruher SC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10548,2011-01-14T18:00:00,bl2,2010,18. Spieltag,Karlsruher SC,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10548,2011-01-14T18:00:00,bl2,2010,18. Spieltag,Karlsruher SC,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10550,2011-01-14T18:00:00,bl2,2010,18. Spieltag,1. FC Union Berlin,Alemannia Aachen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10550,2011-01-14T18:00:00,bl2,2010,18. Spieltag,1. FC Union Berlin,Alemannia Aachen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10546,2011-01-15T13:00:00,bl2,2010,18. Spieltag,Fortuna Düsseldorf,Energie Cottbus,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10546,2011-01-15T13:00:00,bl2,2010,18. Spieltag,Fortuna Düsseldorf,Energie Cottbus,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10547,2011-01-15T13:00:00,bl2,2010,18. Spieltag,TSV 1860 München,VfL Bochum,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10547,2011-01-15T13:00:00,bl2,2010,18. Spieltag,TSV 1860 München,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10549,2011-01-16T13:30:00,bl2,2010,18. Spieltag,FC Augsburg,FC Ingolstadt 04,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10549,2011-01-16T13:30:00,bl2,2010,18. Spieltag,FC Augsburg,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10551,2011-01-16T13:30:00,bl2,2010,18. Spieltag,DSC Arminia Bielefeld,FSV Frankfurt,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10551,2011-01-16T13:30:00,bl2,2010,18. Spieltag,DSC Arminia Bielefeld,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10552,2011-01-16T13:30:00,bl2,2010,18. Spieltag,MSV Duisburg,VfL Osnabrück,True,Endergebnis,0,Unknown,4,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10552,2011-01-16T13:30:00,bl2,2010,18. Spieltag,MSV Duisburg,VfL Osnabrück,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10544,2011-01-17T20:15:00,bl2,2010,18. Spieltag,Rot-Weiss Oberhausen,Hertha BSC,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10544,2011-01-17T20:15:00,bl2,2010,18. Spieltag,Rot-Weiss Oberhausen,Hertha BSC,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10545,2011-01-18T19:00:00,bl2,2010,18. Spieltag,Erzgebirge Aue,SC Paderborn 07,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10545,2011-01-18T19:00:00,bl2,2010,18. Spieltag,Erzgebirge Aue,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10554,2011-01-21T18:00:00,bl2,2010,19. Spieltag,FC Ingolstadt 04,MSV Duisburg,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10554,2011-01-21T18:00:00,bl2,2010,19. Spieltag,FC Ingolstadt 04,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10556,2011-01-21T18:00:00,bl2,2010,19. Spieltag,SC Paderborn 07,FC Augsburg,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10556,2011-01-21T18:00:00,bl2,2010,19. Spieltag,SC Paderborn 07,FC Augsburg,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10557,2011-01-21T18:00:00,bl2,2010,19. Spieltag,VfL Osnabrück,TSV 1860 München,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10557,2011-01-21T18:00:00,bl2,2010,19. Spieltag,VfL Osnabrück,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10555,2011-01-22T13:00:00,bl2,2010,19. Spieltag,Energie Cottbus,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10555,2011-01-22T13:00:00,bl2,2010,19. Spieltag,Energie Cottbus,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10559,2011-01-22T13:00:00,bl2,2010,19. Spieltag,Alemannia Aachen,Karlsruher SC,True,Endergebnis,0,Unknown,4,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10559,2011-01-22T13:00:00,bl2,2010,19. Spieltag,Alemannia Aachen,Karlsruher SC,True,Halbzeit,0,Unknown,3,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10553,2011-01-23T13:30:00,bl2,2010,19. Spieltag,Hertha BSC,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,4,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10553,2011-01-23T13:30:00,bl2,2010,19. Spieltag,Hertha BSC,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10560,2011-01-23T13:30:00,bl2,2010,19. Spieltag,SpVgg Greuther Fürth,1. FC Union Berlin,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10560,2011-01-23T13:30:00,bl2,2010,19. Spieltag,SpVgg Greuther Fürth,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10561,2011-01-23T13:30:00,bl2,2010,19. Spieltag,FSV Frankfurt,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10561,2011-01-23T13:30:00,bl2,2010,19. Spieltag,FSV Frankfurt,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10558,2011-01-24T20:15:00,bl2,2010,19. Spieltag,VfL Bochum,Erzgebirge Aue,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10558,2011-01-24T20:15:00,bl2,2010,19. Spieltag,VfL Bochum,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10567,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Rot-Weiss Oberhausen,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10567,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Rot-Weiss Oberhausen,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10569,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Fortuna Düsseldorf,FSV Frankfurt,True,Endergebnis,0,Unknown,6,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10569,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Fortuna Düsseldorf,FSV Frankfurt,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10570,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Erzgebirge Aue,VfL Osnabrück,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10570,2011-01-28T18:00:00,bl2,2010,20. Spieltag,Erzgebirge Aue,VfL Osnabrück,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10564,2011-01-29T13:00:00,bl2,2010,20. Spieltag,TSV 1860 München,MSV Duisburg,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10564,2011-01-29T13:00:00,bl2,2010,20. Spieltag,TSV 1860 München,MSV Duisburg,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10568,2011-01-29T13:00:00,bl2,2010,20. Spieltag,Alemannia Aachen,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10568,2011-01-29T13:00:00,bl2,2010,20. Spieltag,Alemannia Aachen,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10562,2011-01-30T13:30:00,bl2,2010,20. Spieltag,DSC Arminia Bielefeld,Hertha BSC,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10562,2011-01-30T13:30:00,bl2,2010,20. Spieltag,DSC Arminia Bielefeld,Hertha BSC,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10563,2011-01-30T13:30:00,bl2,2010,20. Spieltag,1. FC Union Berlin,SC Paderborn 07,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10563,2011-01-30T13:30:00,bl2,2010,20. Spieltag,1. FC Union Berlin,SC Paderborn 07,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10566,2011-01-30T13:30:00,bl2,2010,20. Spieltag,Karlsruher SC,Energie Cottbus,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10566,2011-01-30T13:30:00,bl2,2010,20. Spieltag,Karlsruher SC,Energie Cottbus,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10565,2011-01-31T20:15:00,bl2,2010,20. Spieltag,FC Augsburg,VfL Bochum,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10565,2011-01-31T20:15:00,bl2,2010,20. Spieltag,FC Augsburg,VfL Bochum,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10543,2011-02-01T18:00:00,bl2,2010,17. Spieltag,Erzgebirge Aue,FSV Frankfurt,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10543,2011-02-01T18:00:00,bl2,2010,17. Spieltag,Erzgebirge Aue,FSV Frankfurt,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10574,2011-02-04T18:00:00,bl2,2010,21. Spieltag,FSV Frankfurt,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10574,2011-02-04T18:00:00,bl2,2010,21. Spieltag,FSV Frankfurt,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10576,2011-02-04T18:00:00,bl2,2010,21. Spieltag,Energie Cottbus,Alemannia Aachen,True,Endergebnis,0,Unknown,3,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10576,2011-02-04T18:00:00,bl2,2010,21. Spieltag,Energie Cottbus,Alemannia Aachen,True,Halbzeit,0,Unknown,2,3,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10577,2011-02-04T18:00:00,bl2,2010,21. Spieltag,VfL Osnabrück,FC Augsburg,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10577,2011-02-04T18:00:00,bl2,2010,21. Spieltag,VfL Osnabrück,FC Augsburg,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10573,2011-02-05T13:00:00,bl2,2010,21. Spieltag,SC Paderborn 07,Karlsruher SC,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10573,2011-02-05T13:00:00,bl2,2010,21. Spieltag,SC Paderborn 07,Karlsruher SC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10575,2011-02-05T13:00:00,bl2,2010,21. Spieltag,Hertha BSC,1. FC Union Berlin,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10575,2011-02-05T13:00:00,bl2,2010,21. Spieltag,Hertha BSC,1. FC Union Berlin,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10572,2011-02-06T13:30:00,bl2,2010,21. Spieltag,FC Ingolstadt 04,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10572,2011-02-06T13:30:00,bl2,2010,21. Spieltag,FC Ingolstadt 04,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10578,2011-02-06T13:30:00,bl2,2010,21. Spieltag,MSV Duisburg,Erzgebirge Aue,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10578,2011-02-06T13:30:00,bl2,2010,21. Spieltag,MSV Duisburg,Erzgebirge Aue,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10579,2011-02-06T13:30:00,bl2,2010,21. Spieltag,VfL Bochum,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10579,2011-02-06T13:30:00,bl2,2010,21. Spieltag,VfL Bochum,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10571,2011-02-07T20:15:00,bl2,2010,21. Spieltag,TSV 1860 München,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10571,2011-02-07T20:15:00,bl2,2010,21. Spieltag,TSV 1860 München,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10581,2011-02-11T18:00:00,bl2,2010,22. Spieltag,Rot-Weiss Oberhausen,SC Paderborn 07,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10581,2011-02-11T18:00:00,bl2,2010,22. Spieltag,Rot-Weiss Oberhausen,SC Paderborn 07,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10589,2011-02-11T18:00:00,bl2,2010,22. Spieltag,1. FC Union Berlin,VfL Osnabrück,True,Endergebnis,0,Unknown,3,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10589,2011-02-11T18:00:00,bl2,2010,22. Spieltag,1. FC Union Berlin,VfL Osnabrück,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10582,2011-02-11T20:30:00,bl2,2010,22. Spieltag,FC Augsburg,MSV Duisburg,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10582,2011-02-11T20:30:00,bl2,2010,22. Spieltag,FC Augsburg,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10587,2011-02-12T13:00:00,bl2,2010,22. Spieltag,SpVgg Greuther Fürth,Energie Cottbus,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10587,2011-02-12T13:00:00,bl2,2010,22. Spieltag,SpVgg Greuther Fürth,Energie Cottbus,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10588,2011-02-12T13:00:00,bl2,2010,22. Spieltag,Alemannia Aachen,FSV Frankfurt,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10588,2011-02-12T13:00:00,bl2,2010,22. Spieltag,Alemannia Aachen,FSV Frankfurt,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10580,2011-02-13T13:30:00,bl2,2010,22. Spieltag,Karlsruher SC,Hertha BSC,True,Endergebnis,0,Unknown,2,6,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10580,2011-02-13T13:30:00,bl2,2010,22. Spieltag,Karlsruher SC,Hertha BSC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10583,2011-02-13T13:30:00,bl2,2010,22. Spieltag,DSC Arminia Bielefeld,VfL Bochum,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10583,2011-02-13T13:30:00,bl2,2010,22. Spieltag,DSC Arminia Bielefeld,VfL Bochum,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10586,2011-02-13T13:30:00,bl2,2010,22. Spieltag,Fortuna Düsseldorf,FC Ingolstadt 04,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10586,2011-02-13T13:30:00,bl2,2010,22. Spieltag,Fortuna Düsseldorf,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10584,2011-02-14T20:15:00,bl2,2010,22. Spieltag,Erzgebirge Aue,TSV 1860 München,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10584,2011-02-14T20:15:00,bl2,2010,22. Spieltag,Erzgebirge Aue,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10590,2011-02-18T18:00:00,bl2,2010,23. Spieltag,VfL Bochum,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10590,2011-02-18T18:00:00,bl2,2010,23. Spieltag,VfL Bochum,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10594,2011-02-18T18:00:00,bl2,2010,23. Spieltag,FC Ingolstadt 04,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10594,2011-02-18T18:00:00,bl2,2010,23. Spieltag,FC Ingolstadt 04,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10597,2011-02-18T18:00:00,bl2,2010,23. Spieltag,TSV 1860 München,FC Augsburg,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10597,2011-02-18T18:00:00,bl2,2010,23. Spieltag,TSV 1860 München,FC Augsburg,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10595,2011-02-19T13:00:00,bl2,2010,23. Spieltag,MSV Duisburg,1. FC Union Berlin,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10595,2011-02-19T13:00:00,bl2,2010,23. Spieltag,MSV Duisburg,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10596,2011-02-19T13:00:00,bl2,2010,23. Spieltag,SC Paderborn 07,Alemannia Aachen,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10596,2011-02-19T13:00:00,bl2,2010,23. Spieltag,SC Paderborn 07,Alemannia Aachen,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10591,2011-02-20T13:30:00,bl2,2010,23. Spieltag,Erzgebirge Aue,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10591,2011-02-20T13:30:00,bl2,2010,23. Spieltag,Erzgebirge Aue,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10593,2011-02-20T13:30:00,bl2,2010,23. Spieltag,FSV Frankfurt,Karlsruher SC,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10593,2011-02-20T13:30:00,bl2,2010,23. Spieltag,FSV Frankfurt,Karlsruher SC,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10598,2011-02-20T13:30:00,bl2,2010,23. Spieltag,VfL Osnabrück,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10598,2011-02-20T13:30:00,bl2,2010,23. Spieltag,VfL Osnabrück,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10592,2011-02-21T20:15:00,bl2,2010,23. Spieltag,Hertha BSC,Energie Cottbus,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10592,2011-02-21T20:15:00,bl2,2010,23. Spieltag,Hertha BSC,Energie Cottbus,True,Halbzeit,0,Unknown,2,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10601,2011-02-25T18:00:00,bl2,2010,24. Spieltag,Rot-Weiss Oberhausen,MSV Duisburg,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10601,2011-02-25T18:00:00,bl2,2010,24. Spieltag,Rot-Weiss Oberhausen,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10602,2011-02-25T18:00:00,bl2,2010,24. Spieltag,1. FC Union Berlin,TSV 1860 München,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10602,2011-02-25T18:00:00,bl2,2010,24. Spieltag,1. FC Union Berlin,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10603,2011-02-25T18:00:00,bl2,2010,24. Spieltag,Energie Cottbus,FSV Frankfurt,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10603,2011-02-25T18:00:00,bl2,2010,24. Spieltag,Energie Cottbus,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10599,2011-02-26T13:00:00,bl2,2010,24. Spieltag,Alemannia Aachen,Hertha BSC,True,Endergebnis,0,Unknown,0,5,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10599,2011-02-26T13:00:00,bl2,2010,24. Spieltag,Alemannia Aachen,Hertha BSC,True,Halbzeit,0,Unknown,0,3,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10600,2011-02-26T13:00:00,bl2,2010,24. Spieltag,DSC Arminia Bielefeld,SC Paderborn 07,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10600,2011-02-26T13:00:00,bl2,2010,24. Spieltag,DSC Arminia Bielefeld,SC Paderborn 07,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10604,2011-02-27T13:30:00,bl2,2010,24. Spieltag,Fortuna Düsseldorf,VfL Osnabrück,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10604,2011-02-27T13:30:00,bl2,2010,24. Spieltag,Fortuna Düsseldorf,VfL Osnabrück,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10606,2011-02-27T13:30:00,bl2,2010,24. Spieltag,SpVgg Greuther Fürth,VfL Bochum,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10606,2011-02-27T13:30:00,bl2,2010,24. Spieltag,SpVgg Greuther Fürth,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10607,2011-02-27T13:30:00,bl2,2010,24. Spieltag,Karlsruher SC,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10607,2011-02-27T13:30:00,bl2,2010,24. Spieltag,Karlsruher SC,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10605,2011-02-28T20:15:00,bl2,2010,24. Spieltag,FC Augsburg,Erzgebirge Aue,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10605,2011-02-28T20:15:00,bl2,2010,24. Spieltag,FC Augsburg,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10612,2011-03-04T18:00:00,bl2,2010,25. Spieltag,VfL Osnabrück,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10612,2011-03-04T18:00:00,bl2,2010,25. Spieltag,VfL Osnabrück,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10613,2011-03-04T18:00:00,bl2,2010,25. Spieltag,Hertha BSC,FSV Frankfurt,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10613,2011-03-04T18:00:00,bl2,2010,25. Spieltag,Hertha BSC,FSV Frankfurt,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10616,2011-03-04T18:00:00,bl2,2010,25. Spieltag,TSV 1860 München,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10616,2011-03-04T18:00:00,bl2,2010,25. Spieltag,TSV 1860 München,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10609,2011-03-05T13:00:00,bl2,2010,25. Spieltag,SC Paderborn 07,Energie Cottbus,True,Endergebnis,0,Unknown,0,5,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10609,2011-03-05T13:00:00,bl2,2010,25. Spieltag,SC Paderborn 07,Energie Cottbus,True,Halbzeit,0,Unknown,0,4,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10610,2011-03-05T13:00:00,bl2,2010,25. Spieltag,VfL Bochum,Karlsruher SC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10610,2011-03-05T13:00:00,bl2,2010,25. Spieltag,VfL Bochum,Karlsruher SC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10608,2011-03-06T13:30:00,bl2,2010,25. Spieltag,MSV Duisburg,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10608,2011-03-06T13:30:00,bl2,2010,25. Spieltag,MSV Duisburg,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10614,2011-03-06T13:30:00,bl2,2010,25. Spieltag,Erzgebirge Aue,1. FC Union Berlin,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10614,2011-03-06T13:30:00,bl2,2010,25. Spieltag,Erzgebirge Aue,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10615,2011-03-06T13:30:00,bl2,2010,25. Spieltag,FC Ingolstadt 04,Alemannia Aachen,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10615,2011-03-06T13:30:00,bl2,2010,25. Spieltag,FC Ingolstadt 04,Alemannia Aachen,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10611,2011-03-07T20:15:00,bl2,2010,25. Spieltag,FC Augsburg,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,5,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10611,2011-03-07T20:15:00,bl2,2010,25. Spieltag,FC Augsburg,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10621,2011-03-11T18:00:00,bl2,2010,26. Spieltag,Karlsruher SC,MSV Duisburg,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10621,2011-03-11T18:00:00,bl2,2010,26. Spieltag,Karlsruher SC,MSV Duisburg,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10622,2011-03-11T18:00:00,bl2,2010,26. Spieltag,FSV Frankfurt,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10622,2011-03-11T18:00:00,bl2,2010,26. Spieltag,FSV Frankfurt,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10625,2011-03-11T18:00:00,bl2,2010,26. Spieltag,Rot-Weiss Oberhausen,Erzgebirge Aue,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10625,2011-03-11T18:00:00,bl2,2010,26. Spieltag,Rot-Weiss Oberhausen,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10618,2011-03-12T13:00:00,bl2,2010,26. Spieltag,1. FC Union Berlin,FC Augsburg,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10618,2011-03-12T13:00:00,bl2,2010,26. Spieltag,1. FC Union Berlin,FC Augsburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10619,2011-03-12T13:00:00,bl2,2010,26. Spieltag,Fortuna Düsseldorf,SC Paderborn 07,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10619,2011-03-12T13:00:00,bl2,2010,26. Spieltag,Fortuna Düsseldorf,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10620,2011-03-13T13:30:00,bl2,2010,26. Spieltag,Alemannia Aachen,VfL Bochum,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10620,2011-03-13T13:30:00,bl2,2010,26. Spieltag,Alemannia Aachen,VfL Bochum,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10623,2011-03-13T13:30:00,bl2,2010,26. Spieltag,DSC Arminia Bielefeld,TSV 1860 München,True,Endergebnis,0,Unknown,0,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10623,2011-03-13T13:30:00,bl2,2010,26. Spieltag,DSC Arminia Bielefeld,TSV 1860 München,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10624,2011-03-13T13:30:00,bl2,2010,26. Spieltag,Energie Cottbus,VfL Osnabrück,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10624,2011-03-13T13:30:00,bl2,2010,26. Spieltag,Energie Cottbus,VfL Osnabrück,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10617,2011-03-14T20:15:00,bl2,2010,26. Spieltag,SpVgg Greuther Fürth,Hertha BSC,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10617,2011-03-14T20:15:00,bl2,2010,26. Spieltag,SpVgg Greuther Fürth,Hertha BSC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10626,2011-03-18T18:00:00,bl2,2010,27. Spieltag,MSV Duisburg,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10626,2011-03-18T18:00:00,bl2,2010,27. Spieltag,MSV Duisburg,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10629,2011-03-18T18:00:00,bl2,2010,27. Spieltag,FC Ingolstadt 04,Hertha BSC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10629,2011-03-18T18:00:00,bl2,2010,27. Spieltag,FC Ingolstadt 04,Hertha BSC,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10630,2011-03-18T18:00:00,bl2,2010,27. Spieltag,TSV 1860 München,Karlsruher SC,True,Endergebnis,0,Unknown,5,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10630,2011-03-18T18:00:00,bl2,2010,27. Spieltag,TSV 1860 München,Karlsruher SC,True,Halbzeit,0,Unknown,3,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10633,2011-03-19T13:00:00,bl2,2010,27. Spieltag,VfL Osnabrück,Alemannia Aachen,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10633,2011-03-19T13:00:00,bl2,2010,27. Spieltag,VfL Osnabrück,Alemannia Aachen,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10634,2011-03-19T13:00:00,bl2,2010,27. Spieltag,FC Augsburg,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10634,2011-03-19T13:00:00,bl2,2010,27. Spieltag,FC Augsburg,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10627,2011-03-20T13:30:00,bl2,2010,27. Spieltag,1. FC Union Berlin,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10627,2011-03-20T13:30:00,bl2,2010,27. Spieltag,1. FC Union Berlin,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10631,2011-03-20T13:30:00,bl2,2010,27. Spieltag,SC Paderborn 07,FSV Frankfurt,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10631,2011-03-20T13:30:00,bl2,2010,27. Spieltag,SC Paderborn 07,FSV Frankfurt,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10632,2011-03-20T13:30:00,bl2,2010,27. Spieltag,Erzgebirge Aue,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10632,2011-03-20T13:30:00,bl2,2010,27. Spieltag,Erzgebirge Aue,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10628,2011-03-21T20:15:00,bl2,2010,27. Spieltag,VfL Bochum,Energie Cottbus,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10628,2011-03-21T20:15:00,bl2,2010,27. Spieltag,VfL Bochum,Energie Cottbus,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10635,2011-04-01T18:00:00,bl2,2010,28. Spieltag,DSC Arminia Bielefeld,FC Augsburg,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10635,2011-04-01T18:00:00,bl2,2010,28. Spieltag,DSC Arminia Bielefeld,FC Augsburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10640,2011-04-01T18:00:00,bl2,2010,28. Spieltag,Energie Cottbus,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10640,2011-04-01T18:00:00,bl2,2010,28. Spieltag,Energie Cottbus,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10642,2011-04-01T18:00:00,bl2,2010,28. Spieltag,Karlsruher SC,VfL Osnabrück,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10642,2011-04-01T18:00:00,bl2,2010,28. Spieltag,Karlsruher SC,VfL Osnabrück,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10637,2011-04-02T13:00:00,bl2,2010,28. Spieltag,SpVgg Greuther Fürth,MSV Duisburg,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10637,2011-04-02T13:00:00,bl2,2010,28. Spieltag,SpVgg Greuther Fürth,MSV Duisburg,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10643,2011-04-02T13:00:00,bl2,2010,28. Spieltag,Fortuna Düsseldorf,Erzgebirge Aue,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10643,2011-04-02T13:00:00,bl2,2010,28. Spieltag,Fortuna Düsseldorf,Erzgebirge Aue,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10636,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Hertha BSC,SC Paderborn 07,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10636,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Hertha BSC,SC Paderborn 07,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10639,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Alemannia Aachen,TSV 1860 München,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10639,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Alemannia Aachen,TSV 1860 München,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10641,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Rot-Weiss Oberhausen,1. FC Union Berlin,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10641,2011-04-03T13:30:00,bl2,2010,28. Spieltag,Rot-Weiss Oberhausen,1. FC Union Berlin,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10638,2011-04-04T20:15:00,bl2,2010,28. Spieltag,FSV Frankfurt,VfL Bochum,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10638,2011-04-04T20:15:00,bl2,2010,28. Spieltag,FSV Frankfurt,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10645,2011-04-08T18:00:00,bl2,2010,29. Spieltag,VfL Osnabrück,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10645,2011-04-08T18:00:00,bl2,2010,29. Spieltag,VfL Osnabrück,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10650,2011-04-08T18:00:00,bl2,2010,29. Spieltag,FC Augsburg,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10650,2011-04-08T18:00:00,bl2,2010,29. Spieltag,FC Augsburg,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10651,2011-04-08T18:00:00,bl2,2010,29. Spieltag,MSV Duisburg,Alemannia Aachen,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10651,2011-04-08T18:00:00,bl2,2010,29. Spieltag,MSV Duisburg,Alemannia Aachen,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10644,2011-04-09T13:00:00,bl2,2010,29. Spieltag,Rot-Weiss Oberhausen,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10644,2011-04-09T13:00:00,bl2,2010,29. Spieltag,Rot-Weiss Oberhausen,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10646,2011-04-09T13:00:00,bl2,2010,29. Spieltag,TSV 1860 München,Energie Cottbus,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10646,2011-04-09T13:00:00,bl2,2010,29. Spieltag,TSV 1860 München,Energie Cottbus,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10648,2011-04-10T13:30:00,bl2,2010,29. Spieltag,Erzgebirge Aue,Karlsruher SC,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10648,2011-04-10T13:30:00,bl2,2010,29. Spieltag,Erzgebirge Aue,Karlsruher SC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10649,2011-04-10T13:30:00,bl2,2010,29. Spieltag,SC Paderborn 07,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10649,2011-04-10T13:30:00,bl2,2010,29. Spieltag,SC Paderborn 07,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10652,2011-04-10T13:30:00,bl2,2010,29. Spieltag,1. FC Union Berlin,FSV Frankfurt,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10652,2011-04-10T13:30:00,bl2,2010,29. Spieltag,1. FC Union Berlin,FSV Frankfurt,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10647,2011-04-11T20:15:00,bl2,2010,29. Spieltag,VfL Bochum,Hertha BSC,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10647,2011-04-11T20:15:00,bl2,2010,29. Spieltag,VfL Bochum,Hertha BSC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10656,2011-04-15T18:00:00,bl2,2010,30. Spieltag,FSV Frankfurt,TSV 1860 München,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10656,2011-04-15T18:00:00,bl2,2010,30. Spieltag,FSV Frankfurt,TSV 1860 München,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10657,2011-04-15T18:00:00,bl2,2010,30. Spieltag,Fortuna Düsseldorf,1. FC Union Berlin,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10657,2011-04-15T18:00:00,bl2,2010,30. Spieltag,Fortuna Düsseldorf,1. FC Union Berlin,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10660,2011-04-15T18:00:00,bl2,2010,30. Spieltag,FC Ingolstadt 04,VfL Bochum,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10660,2011-04-15T18:00:00,bl2,2010,30. Spieltag,FC Ingolstadt 04,VfL Bochum,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10655,2011-04-16T13:00:00,bl2,2010,30. Spieltag,Energie Cottbus,MSV Duisburg,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10655,2011-04-16T13:00:00,bl2,2010,30. Spieltag,Energie Cottbus,MSV Duisburg,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10659,2011-04-16T13:00:00,bl2,2010,30. Spieltag,Hertha BSC,VfL Osnabrück,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10659,2011-04-16T13:00:00,bl2,2010,30. Spieltag,Hertha BSC,VfL Osnabrück,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10654,2011-04-17T13:30:00,bl2,2010,30. Spieltag,SpVgg Greuther Fürth,SC Paderborn 07,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10654,2011-04-17T13:30:00,bl2,2010,30. Spieltag,SpVgg Greuther Fürth,SC Paderborn 07,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10658,2011-04-17T13:30:00,bl2,2010,30. Spieltag,DSC Arminia Bielefeld,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10658,2011-04-17T13:30:00,bl2,2010,30. Spieltag,DSC Arminia Bielefeld,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10661,2011-04-17T13:30:00,bl2,2010,30. Spieltag,Alemannia Aachen,Erzgebirge Aue,True,Endergebnis,0,Unknown,1,5,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10661,2011-04-17T13:30:00,bl2,2010,30. Spieltag,Alemannia Aachen,Erzgebirge Aue,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10653,2011-04-18T20:15:00,bl2,2010,30. Spieltag,Karlsruher SC,FC Augsburg,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10653,2011-04-18T20:15:00,bl2,2010,30. Spieltag,Karlsruher SC,FC Augsburg,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10662,2011-04-21T18:00:00,bl2,2010,31. Spieltag,SC Paderborn 07,VfL Bochum,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10662,2011-04-21T18:00:00,bl2,2010,31. Spieltag,SC Paderborn 07,VfL Bochum,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10665,2011-04-21T18:00:00,bl2,2010,31. Spieltag,Erzgebirge Aue,Energie Cottbus,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10665,2011-04-21T18:00:00,bl2,2010,31. Spieltag,Erzgebirge Aue,Energie Cottbus,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10669,2011-04-21T18:00:00,bl2,2010,31. Spieltag,VfL Osnabrück,FSV Frankfurt,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10669,2011-04-21T18:00:00,bl2,2010,31. Spieltag,VfL Osnabrück,FSV Frankfurt,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10666,2011-04-23T13:00:00,bl2,2010,31. Spieltag,Rot-Weiss Oberhausen,Karlsruher SC,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10666,2011-04-23T13:00:00,bl2,2010,31. Spieltag,Rot-Weiss Oberhausen,Karlsruher SC,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10667,2011-04-23T13:00:00,bl2,2010,31. Spieltag,TSV 1860 München,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10667,2011-04-23T13:00:00,bl2,2010,31. Spieltag,TSV 1860 München,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10664,2011-04-24T13:30:00,bl2,2010,31. Spieltag,Fortuna Düsseldorf,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,2,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10664,2011-04-24T13:30:00,bl2,2010,31. Spieltag,Fortuna Düsseldorf,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10668,2011-04-24T13:30:00,bl2,2010,31. Spieltag,FC Augsburg,Alemannia Aachen,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10668,2011-04-24T13:30:00,bl2,2010,31. Spieltag,FC Augsburg,Alemannia Aachen,True,Halbzeit,0,Unknown,1,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10670,2011-04-24T13:30:00,bl2,2010,31. Spieltag,1. FC Union Berlin,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10670,2011-04-24T13:30:00,bl2,2010,31. Spieltag,1. FC Union Berlin,FC Ingolstadt 04,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10663,2011-04-25T20:15:00,bl2,2010,31. Spieltag,MSV Duisburg,Hertha BSC,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10663,2011-04-25T20:15:00,bl2,2010,31. Spieltag,MSV Duisburg,Hertha BSC,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10672,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Karlsruher SC,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,2,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10672,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Karlsruher SC,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10674,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Hertha BSC,TSV 1860 München,True,Endergebnis,0,Unknown,1,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10674,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Hertha BSC,TSV 1860 München,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10675,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Alemannia Aachen,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,4,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10675,2011-04-29T18:00:00,bl2,2010,32. Spieltag,Alemannia Aachen,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10676,2011-04-29T18:00:00,bl2,2010,32. Spieltag,SC Paderborn 07,VfL Osnabrück,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10676,2011-04-29T18:00:00,bl2,2010,32. Spieltag,SC Paderborn 07,VfL Osnabrück,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10679,2011-04-29T18:00:00,bl2,2010,32. Spieltag,VfL Bochum,1. FC Union Berlin,True,Endergebnis,0,Unknown,3,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10679,2011-04-29T18:00:00,bl2,2010,32. Spieltag,VfL Bochum,1. FC Union Berlin,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10673,2011-04-30T13:00:00,bl2,2010,32. Spieltag,FSV Frankfurt,MSV Duisburg,True,Endergebnis,0,Unknown,0,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10673,2011-04-30T13:00:00,bl2,2010,32. Spieltag,FSV Frankfurt,MSV Duisburg,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10677,2011-04-30T13:00:00,bl2,2010,32. Spieltag,FC Ingolstadt 04,Erzgebirge Aue,True,Endergebnis,0,Unknown,0,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10677,2011-04-30T13:00:00,bl2,2010,32. Spieltag,FC Ingolstadt 04,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10678,2011-04-30T13:00:00,bl2,2010,32. Spieltag,SpVgg Greuther Fürth,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,1,0,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10678,2011-04-30T13:00:00,bl2,2010,32. Spieltag,SpVgg Greuther Fürth,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10671,2011-05-02T20:15:00,bl2,2010,32. Spieltag,Energie Cottbus,FC Augsburg,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10671,2011-05-02T20:15:00,bl2,2010,32. Spieltag,Energie Cottbus,FC Augsburg,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10680,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Erzgebirge Aue,Hertha BSC,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10680,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Erzgebirge Aue,Hertha BSC,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10681,2011-05-08T13:30:00,bl2,2010,33. Spieltag,MSV Duisburg,SC Paderborn 07,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10681,2011-05-08T13:30:00,bl2,2010,33. Spieltag,MSV Duisburg,SC Paderborn 07,True,Halbzeit,0,Unknown,2,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10682,2011-05-08T13:30:00,bl2,2010,33. Spieltag,1. FC Union Berlin,Energie Cottbus,True,Endergebnis,0,Unknown,4,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10682,2011-05-08T13:30:00,bl2,2010,33. Spieltag,1. FC Union Berlin,Energie Cottbus,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10683,2011-05-08T13:30:00,bl2,2010,33. Spieltag,DSC Arminia Bielefeld,Karlsruher SC,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10683,2011-05-08T13:30:00,bl2,2010,33. Spieltag,DSC Arminia Bielefeld,Karlsruher SC,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10684,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Rot-Weiss Oberhausen,SpVgg Greuther Fürth,True,Endergebnis,0,Unknown,1,4,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10684,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Rot-Weiss Oberhausen,SpVgg Greuther Fürth,True,Halbzeit,0,Unknown,0,2,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10685,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Fortuna Düsseldorf,Alemannia Aachen,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10685,2011-05-08T13:30:00,bl2,2010,33. Spieltag,Fortuna Düsseldorf,Alemannia Aachen,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10686,2011-05-08T13:30:00,bl2,2010,33. Spieltag,FC Augsburg,FSV Frankfurt,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10686,2011-05-08T13:30:00,bl2,2010,33. Spieltag,FC Augsburg,FSV Frankfurt,True,Halbzeit,0,Unknown,1,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10687,2011-05-08T13:30:00,bl2,2010,33. Spieltag,VfL Osnabrück,VfL Bochum,True,Endergebnis,0,Unknown,1,3,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10687,2011-05-08T13:30:00,bl2,2010,33. Spieltag,VfL Osnabrück,VfL Bochum,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10688,2011-05-08T13:30:00,bl2,2010,33. Spieltag,TSV 1860 München,FC Ingolstadt 04,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10688,2011-05-08T13:30:00,bl2,2010,33. Spieltag,TSV 1860 München,FC Ingolstadt 04,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10689,2011-05-15T13:30:00,bl2,2010,34. Spieltag,SpVgg Greuther Fürth,Fortuna Düsseldorf,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10689,2011-05-15T13:30:00,bl2,2010,34. Spieltag,SpVgg Greuther Fürth,Fortuna Düsseldorf,True,Halbzeit,0,Unknown,0,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10690,2011-05-15T13:30:00,bl2,2010,34. Spieltag,VfL Bochum,MSV Duisburg,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10690,2011-05-15T13:30:00,bl2,2010,34. Spieltag,VfL Bochum,MSV Duisburg,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10691,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Alemannia Aachen,DSC Arminia Bielefeld,True,Endergebnis,0,Unknown,1,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10691,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Alemannia Aachen,DSC Arminia Bielefeld,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10692,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Hertha BSC,FC Augsburg,True,Endergebnis,0,Unknown,2,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10692,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Hertha BSC,FC Augsburg,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10693,2011-05-15T13:30:00,bl2,2010,34. Spieltag,SC Paderborn 07,TSV 1860 München,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10693,2011-05-15T13:30:00,bl2,2010,34. Spieltag,SC Paderborn 07,TSV 1860 München,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10694,2011-05-15T13:30:00,bl2,2010,34. Spieltag,FSV Frankfurt,Erzgebirge Aue,True,Endergebnis,0,Unknown,0,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10694,2011-05-15T13:30:00,bl2,2010,34. Spieltag,FSV Frankfurt,Erzgebirge Aue,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10695,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Karlsruher SC,1. FC Union Berlin,True,Endergebnis,0,Unknown,3,2,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10695,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Karlsruher SC,1. FC Union Berlin,True,Halbzeit,0,Unknown,2,1,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10696,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Energie Cottbus,Rot-Weiss Oberhausen,True,Endergebnis,0,Unknown,3,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10696,2011-05-15T13:30:00,bl2,2010,34. Spieltag,Energie Cottbus,Rot-Weiss Oberhausen,True,Halbzeit,0,Unknown,1,0,Ergebnis nach der 1. Halbzeit
+bl2_2010.json,10697,2011-05-15T13:30:00,bl2,2010,34. Spieltag,FC Ingolstadt 04,VfL Osnabrück,True,Endergebnis,0,Unknown,0,1,Ergebnis nach Ende der offiziellen Spielzeit
+bl2_2010.json,10697,2011-05-15T13:30:00,bl2,2010,34. Spieltag,FC Ingolstadt 04,VfL Osnabrück,True,Halbzeit,0,Unknown,0,1,Ergebnis nach der 1. Halbzeit
